@@ -1,0 +1,1 @@
+This repository is meant to serve as a growing knowledge-base of best practices related to Eggplant's DAI testing solution. Below you'll find links to pages containing helpful information and code examples for topics such as project organization, source control and more.
