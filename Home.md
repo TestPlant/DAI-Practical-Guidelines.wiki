@@ -7,6 +7,7 @@ This repository is meant to serve as a growing knowledge-base of best practices 
    - Software Installation & Configuration
 1. Preparation
    - Development Workflows
+   - Identifying Automation Candidates
    - Test Case Storage & References
    - Codebase Style Guide
    - External Dependencies
