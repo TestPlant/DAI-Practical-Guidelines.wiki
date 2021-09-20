@@ -6,7 +6,7 @@ This repository is meant to serve as a growing knowledge-base of best practices 
    - Hardware & Network Requirements
    - Software Installation & Configuration
 1. Preparation
-   - Development Workflows
+   - [Development Workflows](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Development-Workflows)
    - Identifying Automation Candidates
    - Test Case Storage & References
    - Codebase Style Guide
