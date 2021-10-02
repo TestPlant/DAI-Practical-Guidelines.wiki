@@ -1,7 +1,7 @@
 In this section you'll find the various development workflows that serve to establish a healthy and successful project.
 
 - ['Test Case'-Driven Model Development](#test-case-driven-model-development)
-- Source Control Behaviors
+- [Version Control Behaviors](#version-control-behaviors)
 
 ***
 
@@ -18,6 +18,8 @@ Now, after having identified the target of your automation, you can begin to mod
 With your model constructed and representing the user journey as outlined in the test case, you now must write and attach the necessary snippets. The model helps to provide a soft constraint on what additions or changes to your codebase are required. Once the snippets have been connected through the Designer interface, the process is nearly complete.
 
 1. **Build Test Case**<br>
-At this point, you have an exploratory model (and associated automation snippets) that **_could_** execute in a specific pattern which would align with your target test case. However, when it's time for regression-testing, you still need to ensure that certain high-priority test cases have been executed successfully. For this reason, you'll want to build some way to run this specific user journey on demand. You can do this by **(A)** defining a test case within the model using the **Test Case Builder**, or **(B)** writing a script that simply calls the snippets you've written within a specific order. The current recommendation is to write a script, and ignore the Test Case Builder within the designer interface due to a number of reasons documented [**here**](#).
+At this point, you have an exploratory model (and associated automation snippets) that **_could_** execute in a specific pattern which would align with your target test case. However, when it's time for regression-testing, you still need to ensure that certain high-priority test cases have been executed successfully. For this reason, you'll want to build some way to run this specific user journey on demand. You can do this by **(A)** defining a test case within the model using the **Test Case Builder**, or **(B)** writing a script that simply calls the snippets you've written within a specific order.
 
-The process is complete and you now have both a model capable of executing exploratory testing _and_ a test script which chains together the associated snippets in a specific sequence that matches your test case. Now it's time to rinse and repeat!
+The process is complete and you now have both a model capable of executing exploratory testing _and_ a model flow or script which chains together the associated actions or snippets in a specific sequence that matches your test case. Now it's time to rinse and repeat!
+
+### Version Control Behaviors
