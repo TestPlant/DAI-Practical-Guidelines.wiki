@@ -9,7 +9,7 @@ This repository is meant to serve as a growing knowledge-base of best practices 
    - [Development Workflows](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Development-Workflows)
    - [Identifying Automation Candidates](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Identifying-Automation-Candidates)
    - [Test Case Storage & References](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Test-Case-Storage-&-References)
-   - [Codebase Style Guide](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Codebase-Style-Guide)
+   - [Establishing a Style Guide](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Establishing-a-Style-Guide)
    - [External Dependencies](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/External-Dependencies)
 1. **Getting Started**
    - [Suite Organization](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Suite-Organization)
