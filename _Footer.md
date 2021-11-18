@@ -1,1 +1,1 @@
-![Eggplant Infrastructure Diagram](https://keysighttech.sharepoint.com/sites/TechConsultancy/Shared%20Documents/3.%20Deployment%20Resources/Infrastructure/Typical%20DAI%20Setup%20Diagram.png)
+[Eggplant hardware and network requirements](https://keysighttech.sharepoint.com/:w:/r/sites/TechConsultancy/_layouts/15/Doc.aspx?sourcedoc=%7B84739E9D-5C66-47E3-A8E5-A63E6E463B2A%7D&file=Full%20Infrastructure%20Guide.docx&action=default&mobileredirect=true&cid=7ed22f2e-6842-4e7a-8a3d-f68c921f06ae)
