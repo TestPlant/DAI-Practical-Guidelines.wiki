@@ -1,1 +1,1 @@
-.
+[Eggplant Infrastructure Guide](https://keysighttech.sharepoint.com/sites/TechConsultancy/Shared%20Documents/3.%20Deployment%20Resources/Infrastructure/Typical%20DAI%20Setup%20Diagram.png)
