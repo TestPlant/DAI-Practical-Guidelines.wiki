@@ -1,1 +1,1 @@
-For any comments or concerns about the content within the documentation or example code, please email [James Gahan](mailto:james.gahan@eggplantsoftware.com).
+![](https://keysighttech.sharepoint.com/sites/TechConsultancy/Shared%20Documents/3.%20Deployment%20Resources/Infrastructure/Typical%20DAI%20Setup%20Diagram.png)
