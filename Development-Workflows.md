@@ -1,4 +1,4 @@
-In this section you'll find the various development workflows that serve to establish a healthy and successful project.
+In this section you'll find information related to the various development workflows for establishing a healthy and successful Eggplant project.
 
 - ['Test Case'-Driven Model Development](#test-case-driven-model-development)
 - [Version Control Behaviors](#version-control-behaviors)
