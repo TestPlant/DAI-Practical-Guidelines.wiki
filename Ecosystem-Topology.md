@@ -1,6 +1,10 @@
 - [General Topology](#general-topology)
 - [Types of Systems Under Test (SUTs)](#types-of-suts)
 
+#### Quick Downloads
+- [Typical DAI Infrastructure Guide (.docx)](https://github.com/TestPlant/DAI-Practical-Guidelines/files/7704195/Typical.DAI.Infrastructure.Guide.docx)
+- [Complete DAI Setup Diagram (.png)](https://user-images.githubusercontent.com/4438390/145820924-ab6ac9bc-1437-462c-a4f7-9f94e4d15840.png)
+
 ***
 
 ### General Topology
