@@ -6,7 +6,7 @@ This repository is meant to serve as a growing knowledge-base of best practices 
    - [Hardware & Network Requirements](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Hardware-&-Network-Requirements)
    - [Software Installation & Configuration](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Software-Installation-&-Configuration)
 1. **Preparation**
-   - [Helpful Vocabulary](#)
+   - [Helpful Terms & Phrases](#)
    - [Development Workflows](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Development-Workflows)
    - [Identifying Automation Candidates](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Identifying-Automation-Candidates)
    - [Test Case Storage & References](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Test-Case-Storage-&-References)
