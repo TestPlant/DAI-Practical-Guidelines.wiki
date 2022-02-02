@@ -26,5 +26,5 @@ $ yum -y install tigervnc-server xorg-x11-fonts-Type1
 **Note:** It is best to ensure the machine has a static IP address. If it does not, or you do not what this means, please contact your internal IT support team before moving forward.
 ```
 $ ifconfig -a
-//
+// copy the value for the inet property (ex. 192.168.1.215)
 ```
