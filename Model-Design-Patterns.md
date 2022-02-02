@@ -6,7 +6,7 @@
 
 A [**submodel**](https://github.com/TestPlant/DAI-Practical-Guidelines/wiki/Eggplant-Glossary#submodel) is simply a term used to define **a model that has been executed by another model**. This **parent** model will have a connection to the submodel within one of its actions. When the action is executed, the submodel is added to a **stack** of models that are currently active within the execution. When the submodel connects to the _**Exit**_ state, the submodel is then removed from the stack of existing models within this execution, and returns to the parent model to continue.
 
-**Note:** A model cannot be added to a stack in multiple locations within DAI’s current functionality.
+**Note:** A model cannot be added to a stack if it already exists in the stack within DAI’s current functionality.
 
 #### Why should we use submodels?
 The use of submodels within the Eggplant ecosystem solves a handful of functional and workflow-related issues:
